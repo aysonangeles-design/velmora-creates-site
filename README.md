@@ -1,2 +1,3 @@
 # velmora-creates-site
 Website for VelmoraCreates Co.
+ Velo -- our new small-guide guide to our business, launching soon.
